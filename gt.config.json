@@ -1,0 +1,21 @@
+{
+  "$schema": "https://assets.gtx.dev/config-schema.json",
+  "locales": [
+    "fr",
+    "es",
+    "de",
+    "it",
+    "pt-BR",
+    "zh",
+    "ja"
+  ],
+  "baseUrl": "https://api.gtx.wtf",
+  "defaultLocale": "en",
+  "files": {
+    "gt": {
+      "output": "public/_gt/[locale].json"
+    }
+  },
+  "framework": "next-app",
+  "_versionId": "70e69698f0b9fd6ea75ea97f05421098669b8ed27ac98f76567e1227d1c9c79c"
+}
